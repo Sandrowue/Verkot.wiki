@@ -5,3 +5,5 @@ virtuaalikoneen (Virtual Machine, VM) tila, jolloin on käytettävissä koko tie
 ## VMWare-verkot
 Kun tietokoneeseen (host) luodaan uusi virtuaalikone (guest) se liitetään johonkin kolmesta VMWaren vakioverkosta. Oletukena uusi kone luodaan 
 NAT-verkkoon (Network Address Translation). Siinä virtaalikoneelle annetaan intranet-osoite. Koulussa se on vakioitu siten, että Nat-verkossa osoitesarjana on `192.168.196.0/24`. Se kannattaa muuttaa samaksi myös kotona, jolloin koulusta tuodut virtuaalikoneet toimivat suoraan kotikoneessa ilman verkkoasetusmuutoksia. Oikea tietokone eli VMWare host käyttää silloin IP-osoitetta `192.168.196.1` ja virtuaalikone eli VMWare guest saa osoitteensa NAT-verkon DHCP-palvelimelta (Dynamic Host Configuration Protocol). Jos se on ensimmäinen VM, se saa osoitteekseen `192.168.196.128`. Kun Vm liikennöi internettiin, VMWaren NAT-plavelin vaihtaa sen IP-osoitteen oikean tietokoneen todelliseksi IP-osoitteeksi. NAT-palvelin löytyy osoitteesta `192.168.196.2`. Se toimii samalla reittittimenä todelliseen lähiverkkoon. 
+![Untitled Diagram drawio](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/485843ac-3e3e-410e-b299-ab4acfbf990a)
+
