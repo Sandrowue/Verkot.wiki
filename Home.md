@@ -22,3 +22,6 @@ Esimerkkejä verkkopeittestä:
 192.168.196.128 | 255.255.255.0 | 24 | 192.168.196. | 128 | 254
 172.16.184.250 | 255.255.0.0 | 16 | 172.16 | 184.250 | 655
 10.54.27.144 | 255.0.0.0 | 8 | 10 | 54.27.144 | 16 miljoonaa
+
+Alunperin verkkopeitettä ei tarvittu, vaan IP-osoitteen ensimmäisestä oktetista voitiin päätellä verkko- ja koneosien välinen raja.
+Kyseessä ovat ns. luokalliset osoitteet.
