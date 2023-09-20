@@ -17,5 +17,8 @@ Jokaisen reitittimen ja palomuurin tehtävä on suodattaa nämä yleslevitysosoi
 
 Nykyisin ei ole tarvetta jakaa verkko- ja koneosaa pisteen kohdalta (8 bitin välein), vaan jakamine voidaan tehdä vapaasti 2- 30 bittiä. Tällöin puhutaan ns. CIDR-merkinnästä (Classless Inter Domain Routing) tai luokattomista IP-osoitteista. Maski määritellään verkko-osan kuuluvien bittien määrän perusteella, virtuaalikoneemme tapauksessa se olisi `192.168.196.128/24`.
 Esimerkkejä verkkopeittestä:
-| IP-osoite | 
-
+| IP-osoite | Perinteinen maski | CIDR-maski | Verkko-osa (net) | Kone-osa (host) | Max konemäärä / verkko
+|---|---|---|---|---|---|
+192.168.196.128 | 255.255.255.0 | 24 | 192.168.196. | 128 | 254
+172.16.184.250 | 255.255.0.0 | 16 | 172.16 | 184.250 | 655
+10.54.27.144 | 255.0.0.0 | 8 | 10 | 54.27.144 | 16 miljoonaa
