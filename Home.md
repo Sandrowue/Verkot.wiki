@@ -31,3 +31,5 @@ Kyseessä ovat ns. luokalliset osoitteet (class based addressing scheme).
 * C-luokka 192 - 223, 254 konetta / verrko, useimille suuryrityksille liian pieni
 * D-luokka 224 - 239, ryhmälähetysosoitteet (multicast group)
 * E-luokka 240 - 255, kekeilut ja kehitysprojektit (experimental)
+
+😃: Ja ymmärsivät aikoinaan varat oman koneen sisäiseen liikenteeseen viimeisen A-luokan. Windows-koneiden reititystaulussa ohjataan kaikki 127-alkuisiin osoitteisiin liikenteen yhteen **loopback**-osoitteeseen `127.0.0.1` eli vedettiin 16 miljoonaa osoitetta kankkulakaivoon. 
