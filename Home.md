@@ -24,7 +24,7 @@ Esimerkkejä verkkopeittestä:
 10.54.27.144 | 255.0.0.0 | 8 | 10 | 54.27.144 | 16 miljoonaa
 
 Alunperin verkkopeitettä ei tarvittu, vaan IP-osoitteen ensimmäisestä oktetista voitiin päätellä verkko- ja koneosien välinen raja.
-Kyseessä ovat ns. luokalliset osoitteet.
+Kyseessä ovat ns. luokalliset osoitteet (class based addressing scheme).
 
 * A-luokka 1 - 127 16 miloonaa konetta / verkko järjetön määrä yhteen verkkoon
 * B-luokka 128 - 191, 65 tuhatta konetta / verkko, edelleen liian suuri määrä koneita yhteen verkkoon
