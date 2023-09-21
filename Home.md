@@ -89,3 +89,4 @@ VMWare Workstation -ohjelmat Edit-valikosta löytyvällä **Network Editor**-ty�
 
 ![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/3ddd31c6-05a3-4417-afae-d3f76d6d7eab)
 
+![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/df11cb5e-77cf-456a-84cb-676e594829e0)
