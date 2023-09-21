@@ -62,3 +62,7 @@ Domain Name Services on koko internetin kattava hajautettu tietokanta, josta lö
 #### Domain-nimet
 Internetissä käytetään ns. hierarkkisia nimiä, jotka nimeävät yleensä koneen, omistavan organisaation ja verkon tyypin.
 Esim. `www.raseko.fi` DNS nimessä www on koneen nimi, raseko on orgaisaation nimi, ja verkon tyyppi on kansallinen (Suomalainen) verkko. Nimi voidaan muodostaa myös pidemmäksi, esim. `www.europe.bigcompany.com`, jossa on mukana organisaatioyksikkö (OU) europe tai lyhyemmäksi esim. `www.fi`, jossa on vain organisaatio (www) ja verkon tyyppi.
+
+### NAT-palvelin
+
+NAT-palvelin muuttaa lähiverkon sisällä käytettävät yksiyiset IP-osoitteet julkisiksi IP-osoitteiksi silloin, kun lähiverkosta liikennöidään internetiin. Monissa organisaatioissa palvelua käytetään myös omien sisäisten lähiverkkojen välillä liikennöitäessä.
