@@ -80,4 +80,7 @@ Esim. `www.raseko.fi` DNS nimessä www on koneen nimi, raseko on orgaisaation ni
 NAT-palvelin muuttaa lähiverkon sisällä käytettävät yksiyiset IP-osoitteet julkisiksi IP-osoitteiksi silloin, kun lähiverkosta liikennöidään internettiin. Monissa organisaatioissa palvelua käytetään myös omien sisäisten lähiverkkojen välillä liikennöitäessä. Palvelua käytetään IPv4 osoitteiden kanssa, koska niitä ei riitä enää kaikille maailman internettiin liitetyille koneille. IPv6, jossa osoitteesa on 128 bittiä, ei käytä NAT-palvelua.
 ![Kotiverkko](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/59ee2448-deba-408c-b37c-cd7ebb7c3b9d)
 
+## Aiheeseen liittyvät linkit:
+https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki
+
 
