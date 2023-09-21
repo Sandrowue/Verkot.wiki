@@ -84,4 +84,7 @@ Edellisessä kuvassa on tyypillisen kodin tai pienyrityksen verkko. Tietokoneiss
 ### Aiheeseen liittyvät linkit:
 https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki
 
+# Verkkoasetusten muuttaminen WMWaressa
+VMWare Workstation -ohjelmat Edit-valikosta löytyvällä **Network Editor**-työkalulla kannattaa muuttaa oman tietokoneen verkot samoiksi kuin koulussa. Silloin kopioidut virtuaalikoneet toimivat ilman asetusmuutoksia. Koulun verkot ilmenevät seuraavasta kuvasta.
+![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/3ddd31c6-05a3-4417-afae-d3f76d6d7eab)
 
