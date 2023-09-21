@@ -69,7 +69,7 @@ Domain Name Services on koko internetin kattava hajautettu tietokanta, josta lö
 
 #### Domain-nimet
 Internetissä käytetään ns. hierarkkisia nimiä, jotka nimeävät yleensä koneen, omistavan organisaation ja verkon tyypin.
-Esim. `www.raseko.fi` DNS nimessä www on koneen nimi, raseko on orgaisaation nimi, ja verkon tyyppi on kansallinen (Suomalainen) verkko. Nimi voidaan muodostaa myös pidemmäksi, esim. `www.europe.bigcompany.com`, jossa on mukana organisaatioyksikkö (OU) europe tai lyhyemmäksi esim. `www.fi`, jossa on vain organisaatio (www) ja verkon tyyppi.
+Esim. `www.raseko.fi` DNS nimessä www on koneen nimi, raseko on orgaisaation nimi, ja verkon tyyppi on kansallinen (Suomalainen) verkko. Nimi voidaan muodostaa myös pidemmäksi, esim. `www.europe.bigcompany.com`, jossa on mukana organisaatioyksikkö (OU) europe tai lyhyemmäksi esim. `www.fi`, jossa on vain organisaatio (www) ja verkon tyyppi. Koneet rekisteröidään omaan DNS-palvelimeen osoitetietueina (A-record IPv4:ssä AAAA-record IPv6:ssä). A-tietue näyttää seuraavalta `postgres1 IN A 192.168.196.10` tietue sijaitsee tietokannassa vyöhykkeessä (zone) `tivi20oa.intra`. Tällä rakenteella voidaan selvittää koneen `postgres.electricity.intra` IP-osoite.
 
 ### NAT-palvelin
 
