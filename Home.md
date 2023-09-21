@@ -89,4 +89,11 @@ VMWare Workstation -ohjelmat Edit-valikosta löytyvällä **Network Editor**-ty�
 
 ![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/3ddd31c6-05a3-4417-afae-d3f76d6d7eab)
 
+Ikkunasta näkyvät käytössä olevat verkot:
+* VMnet0 Bridged: virtuaalikone liittyy suoraan oikeaan lähiverkkoon. Jos siinä on DHCP-palvelin virtuaalikone saa siltä asetukset.
+* VMNet1 HostOnly: virtuaalikoneet voivat liikennöidä keskenään sekä todellisen tietokoneen kanssa, ei internet-yhteyttä.
+* VMNet8 NAT: Kuten edellinen, mutta internetyhteys NAT-palvelimen kautta.
+
+
+
 ![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/df11cb5e-77cf-456a-84cb-676e594829e0)
