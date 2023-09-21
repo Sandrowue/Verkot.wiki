@@ -10,6 +10,9 @@ NAT-verkkoon (Network Address Translation). Siinä virtaalikoneelle annetaan int
 
 ![Untitled Diagram drawio](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/485843ac-3e3e-410e-b299-ab4acfbf990a)
 
+## Aiheeseen liittyvät linkit:
+https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki
+
 
 ### DHCP-palvelin
 DHCP (Dynamic Host Configuration Protocol) on palvelu jo protokolla määritys siitä, miten tietokone saa automaattisesti toimivat IP-asetukset. VMWaren DHCP jakaa virtuaalikoneille osoitteita väliltä 192.168.196.128 - 192.168.196.250. Verkkopeitteenä (net mask) on oletuksena `255.255.255.0`. Sen avulla koneet saavat tiedon siitä, mikä osa IP-osoitteesta kuuluu verkko-osaan ja mikä koneosaan. `255`, joka on binäärimuodossa `11111111` kertoo, että vastaavot osoitteen 8 bittiä (octet) kuuluvat verkko-osaan. `0`, joka on binäärimuodossa `00000000` puolestaan kertoo, että oktetti kuuluu koneosaan. Esimerkin tapauksessa koneen `192.168.196.128` IP-osoitteesta `192.168.196` kuuluu verkko-osaan eli verkon osoite on `192.168.196.0`. Koneosa osoitteesta on viimeinen oketti `128`. Tietoliikenteessä puhutaan okteteista, kun kyseessä on 8 bitin kokonaisuus. Tämä siksi, että eri aikoina tavun (byte) pituus on vaihdellut 5 - 8 bittiin. Koneelle ei voi koskaan antaa osoitetta, jonka koneosa on ´0´ tai ´255´. IP-osoitetta, jossa kaikki koneosan bitit olisivat `1`-bittejä ei voi myöskään antaa koneelle. NAT- verkossa osoite `192.168.196.255` on varattu sanomien (pakettien) lähettämiseen verkon kaikille koneille. Osoitetta kutsutaan suunnatuksi levitysosoitteeksi (directed broadcast address). 
