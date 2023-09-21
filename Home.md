@@ -59,6 +59,11 @@ Esim. `/30` tai `255.255.255.252` maski on todellisuudessa `11111111111111111111
 ### Yksityiset ja julkiset osoitteet
 Yksityisiä (private, intranet) osoitteita ei omista kukaan, vaan kaikki halukkaat voivat käyttää niitä omien sisäisten verkkojensa laitteissa. Tästä syystä niillä ei voi suoraan käydä internet-liikennettä, vaan ve on vaihdettava NAT-palvelussa julkisiksi IP-osoitteiksi (public, internet). Julkiset IP-osoitteet on ostettava ja rekisteröitävä niitä käyttäville organisaatioille. Myös yksityishenkilö voi ostaa itselleen osoitteen. Käytännössä yksiyishenkilö käyttää oman operaattorinsa julkista IP-osoitetta. Se voi olla muuttumaton (kiinteä, static) tai muuttuva. (dynaaminen), jolloin se saadaan operaattorin DHCP-palvelimelta.
 
+Yksityiset osoitteet:
+* A-luokka 10.0.0.0 (1 kpl à 16 miljoonaa konetta)
+* B-luokat 172.16.0.0/16 - 172.31.0.0/16 (16 kpl à 65 000 konetta)
+* C-luokat 192.168.0.0/24 - 192.168.255.0/24 (256kpl à 250 konetta)
+
 ### DNS-palvelin
 Domain Name Services on koko internetin kattava hajautettu tietokanta, josta löytyvät koneiden nimet ja niitä vastaavat IP-osoitteet. Jokaisessa internettiin näkyvällä verkolla pitää olla DNS-palvelin, joka tuntee tämän verkon koneiden nimet ja IP-osoitteet. DNS-palvelimen ei tarvitse olla fyysisesti samassa verkossa, vaan sen voi ostaa palveluna omalta operaattorilta. Yleensä organisaatiot asentavat DNS-palvelimen myös sisäisiin verkkoihinsa, joiden ei haluta näkyvän internettiin. Tähän tarkoitukseen luodaan verkkotyyppi, joka ei sisälly internetin hierarkiaan, esim. `.intra` tai `.local`.
 
