@@ -10,6 +10,8 @@ NAT-verkkoon (Network Address Translation). Siinä virtaalikoneelle annetaan int
 
 ![Untitled Diagram drawio](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/485843ac-3e3e-410e-b299-ab4acfbf990a)
 
+Asetusten muuttaminen vaatii pääkäyttöoikeudet paikalliseen koneeseen.
+
 ## Aiheeseen liittyvät linkit:
 https://github.com/Raision-seudun-koulutuskuntayhtyma/TADokumentaatio/wiki
 
@@ -89,11 +91,13 @@ VMWare Workstation -ohjelmat Edit-valikosta löytyvällä **Network Editor**-ty�
 
 ![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/3ddd31c6-05a3-4417-afae-d3f76d6d7eab)
 
-Ikkunasta näkyvät käytössä olevat verkot:
-* VMnet0 Bridged: virtuaalikone liittyy suoraan oikeaan lähiverkkoon. Jos siinä on DHCP-palvelin virtuaalikone saa siltä asetukset.
-* VMNet1 HostOnly: virtuaalikoneet voivat liikennöidä keskenään sekä todellisen tietokoneen kanssa, ei internet-yhteyttä.
-* VMNet8 NAT: Kuten edellinen, mutta internetyhteys NAT-palvelimen kautta.
+1. Avaa NAT asetukset
 
+![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/6613e85d-afe8-4e91-a5b1-48093350cf83)
 
+2.Lisää staattinen NAT (port forwarding)
 
-![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/df11cb5e-77cf-456a-84cb-676e594829e0)
+![kuva](https://github.com/Sandrowue/VMWare-verkot/assets/71585959/e6e8c138-5d56-4287-9281-d44da5a5b74c)
+ 
+3. Märrittele oikean koneen portti(host) ja virtuaalikoneen IP ja portti
+
