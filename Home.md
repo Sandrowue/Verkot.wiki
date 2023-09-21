@@ -16,6 +16,19 @@ IP-osoite `255.255.255.255` on puolestaan yleislevitysosoite (broadcast address)
 Jokaisen reitittimen ja palomuurin tehtävä on suodattaa nämä yleslevitysosoitteella varastetut paketit.
 
 Nykyisin ei ole tarvetta jakaa verkko- ja koneosaa pisteen kohdalta (8 bitin välein), vaan jakamine voidaan tehdä vapaasti 2- 30 bittiä. Tällöin puhutaan ns. CIDR-merkinnästä (Classless Inter Domain Routing) tai luokattomista IP-osoitteista. Maski määritellään verkko-osan kuuluvien bittien määrän perusteella, virtuaalikoneemme tapauksessa se olisi `192.168.196.128/24`.
+
+DHCP-palvelin antaa koneille, joilla ei ole kiinteästi määriteltyjä Ip-asetuksia, tarvittavat tiedot lähiverkko- ja internetliikennettä varten. Perustiedot ovat:
+
+* IP-osoite
+* siihen liittyvä verkkopeite
+* lähimmän reitittimen (default gateway, oletusyhdyskäytävä), jonka kautta pääsee omasta lähiverkosta ulos, IP-osoite
+* Nimipalvelimen (DNS), josta saadaan tieto kohdekoneen nimeä vastaavasta IP-osoitteesta, IP-osoite
+* muita tietoja, kuten toimialueen (domain) nimen ja asetusten maksimikäyttöajan
+
+DHCP-palvelin antaa asetukset aina määräajaksi käyttöön. Kun puolet määräajasta on kulunut, DHCP-asiakas pyytää jatkoaikaa. Jos palvelimen asetuksia ei ole muutettu, se myöntää lisää käyttöaikaa. Jos muutoksia on tehty, asiakas joutuu pyytämään itselleen uudet asetukset.
+
+### IP-osoitteet ja verkkopeitteet
+
 Esimerkkejä verkkopeittestä:
 | IP-osoite | Perinteinen maski | CIDR-maski | Verkko-osa (net) | Kone-osa (host) | Max konemäärä / verkko
 |---|---|---|---|---|---|
