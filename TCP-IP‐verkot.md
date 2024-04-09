@@ -1,3 +1,4 @@
 # TCP/IP-verkon periaate
 
-![kuva](https://github.com/Sandrowue/Verkot/assets/71585959/ee7f97d9-7cdd-498b-8baa-15a78aafaf8c)
+![kuva](https://github.com/Sandrowue/Verkot/assets/71585959/ba8b5bf2-6247-48ee-b8e3-999d59c6a8b4)
+
