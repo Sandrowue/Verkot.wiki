@@ -50,6 +50,6 @@ Esim. halutaan muodostaa yhteys palvelimeen `sql1.starasoft.intra`:
 Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern). Kyseessä on binaarimuotoinen esitys, mutta koska luvuista tulee pitkiä, käytetään lyhyempiä muotoja eli kymmenjärjestelmän (desimaali) tai 16-järjestelmän kukuja (heksadesimaali)
 
 | Binääri | Hektadesimaali | Desimaali | 
-| ---|--- |
+|---|---|---|
 11111111 | FF | 255
 00000000 | 00 | 0 
