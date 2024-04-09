@@ -28,4 +28,4 @@ Jokainen organisaatio vastaa palvelimiensa nimipalveluista. Yleisin nimipalvelu 
 ![dna drawio](https://github.com/Sandrowue/Verkot/assets/71585959/24639e98-cba8-44d7-a7be-a2624476ea2b)
 
 Internetissä tietokoneiden nimet ovat hierarkisia. Täydellisesti muodostuettu nimi (Fully Qualified Domain Name, FQDN) on muotoa
-`kone.organisaatio.verkkotyyppi.`. Arkisessa käytössä jätetään viimeinen piste pois koneen nimestä. Esim. Rasekon web-palvelimen nimi olisi FQDN-muodossa `www.raseko.fi.`. Monet organisaatiot eivät kuitenkaan ylläpidä julkista (internettiin näkyvää) nimipalvelua, vaan ovat ulkoistaneet sen omalle operaattorilleen. Todellisuudessa Rasekon web-palvelinkaan ei ole Rasekon verkossa, vaan web-hotellin palvelimella.
+`kone.organisaatio.verkkotyyppi.`. Arkisessa käytössä jätetään viimeinen piste pois koneen nimestä. Esim. Rasekon web-palvelimen nimi olisi FQDN-muodossa `www.raseko.fi.`. Monet organisaatiot eivät kuitenkaan ylläpidä julkista (internettiin näkyvää) nimipalvelua, vaan ovat ulkoistaneet sen omalle operaattorilleen. Todellisuudessa Rasekon web-palvelinkaan ei ole Rasekon verkossa, vaan web-hotellin palvelimella. Sille on luotu alias.
