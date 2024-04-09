@@ -24,3 +24,8 @@ Työasema saa asetukset käyttöönsä vain määrä ajaksi (lease time) joka va
 
 ## DNS-palvelu
 Jokainen organisaatio vastaa palvelimiensa nimipalveluista. Yleisin nimipalvelu on Domain Name Service. Nimipalvelussa käyttäjä tietää palvelimen nimen ja kysyy sitä vastaavaa IP-osoitetta palvelimelta. Jos kysely koskee jonkin toisen organisaation laitetta, kysely välitetään eteenpäin, esim. oman operaattorin nimipalvelimelle (Forwarder DNS), joka taas lähettää sen tarvittaessa eteenpäin.
+
+![dna drawio](https://github.com/Sandrowue/Verkot/assets/71585959/24639e98-cba8-44d7-a7be-a2624476ea2b)
+
+Internetissä tietokoneiden nimet ovat hierarkisia. Täydellisesti muodostuettu nimi (Fully Qualified Domain Name, FQDN) on muotoa
+`kone.organisaatio.verkkotyyppi.`. Arkisessa käytössä jätetään viimeinen piste pois koneen nimestä. Esim. Rasekon web-palvelimen nimi olisi FQDN-muodossa `www.raseko.fi.`. Monet organisaatiot eivät kuitenkaan ylläpidä julkista (internettiin näkyvää) nimipalvelua, vaan ovat ulkoistaneet sen omalle operaattorilleen. Todellisuudessa Rasekon web-palvelinkaan ei ole Rasekon verkossa, vaan web-hotellin palvelimella.
