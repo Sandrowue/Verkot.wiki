@@ -53,3 +53,6 @@ Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern). Kyseessä on b
 |---|---|---|
 11111111 | FF | 255
 00000000 | 00 | 0 
+
+Binääriluvut ovat 2:n potenssija, esim. `1011 0011` luetaan oikealta vasemmalle 
+1 x 2<sup>0</sup> + 1 x 2<sup>1</sup> + 0 x 2<sup>2</sup> + 0 x 2<sup>3</sup> + 1 x 2<sup>4</sup>
