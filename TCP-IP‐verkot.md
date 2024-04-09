@@ -1,4 +1,5 @@
 # TCP/IP-verkon periaate
 
-![kuva](https://github.com/Sandrowue/Verkot/assets/71585959/ba8b5bf2-6247-48ee-b8e3-999d59c6a8b4)
+![ApplicationFrameHost_muokattu](https://github.com/Sandrowue/Verkot/assets/71585959/8309b73d-5ff7-44b1-a50d-072af03299ff)
+
 
