@@ -63,3 +63,5 @@ Desimaali osoite (dot notation | 179 | 123 | 65 | 100
 Binääriosoite | 1011 0011 | 0111 1011 | 0100 0001 | 0110 0100 
 Binäärimaski | 1111 1111 | 1111 1111 | 1111 1111 | 0000 0000
 Desimaalimaski | 255 | 255 | 255 | 0
+
+Maskin tarkoituksen on kertoa, kuinka monta bittiä osoitteesta kuuluu verkko-osaan. Windowsissa on perinteisesti suosittu tapaa, jossa muutetaan bittimaski desimaaliluvuksi okteteittan. Muissa käyttöjärjestelmissä kerrotaan yksinkertaisesti montako bittiä kuuluu verkko-osaan. Maskissa pitää aina olla katkeamaton 1-bittinen ketju, jota seuraa katkeamaton 0-bittinen ketju.
