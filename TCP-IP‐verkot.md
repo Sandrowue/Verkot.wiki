@@ -57,7 +57,7 @@ Oktetilla tarkoitetaan 8 bitin muodostamaa kuviota (bit pattern). Kyseessä on b
 Binääriluvut ovat 2:n potenssija, esim. `1011 0011` luetaan oikealta vasemmalle 
 1 x 2<sup>0</sup> + 1 x 2<sup>1</sup> + 0 x 2<sup>2</sup> + 0 x 2<sup>3</sup> + 1 x 2<sup>4</sup> + 1 x 2<sup>5</sup> + 0 x 2<sup>6</sup> 1 x 2<sup>7</sup> = 1 + 2 + 0 + 16 + 32 + 128 = 179 
 
-Osoite tai peite | 1. oktetti | 2.oktetti | 3.oktetti | 4.oktetti
+| Osoite tai peite | 1. oktetti | 2.oktetti | 3.oktetti | 4.oktetti |
 |---|---|---|---|
 Desimaali osoite 179|123|65|100
 Binääriosoite 1011 0011 | 0111 1011 | 0100 0001 
