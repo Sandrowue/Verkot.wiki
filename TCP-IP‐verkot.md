@@ -34,7 +34,10 @@ Internetissä tietokoneiden nimet ovat hierarkisia. Täydellisesti muodostuettu 
 Suuremmissa organisaatioissa saataa olla useita reitittimien erottamia lähiverkkoja, joissa käytetään **NetBIOS**-nimiä. Ne ovat ei-hierarkkisia konenimiä. Tyypillinen esimerkki voisi olla SQL Server -tietokantapalvelimen instanssinimi. `\\SERVER1\SQLEXPRESS`. Nimiä vastaavia IP-osoitteita voi tallentaa **Windows Internet Name Services** -palvelimelle. Jos sellainen on käytössä DHCP-palvelin kertoo osoitteen työasemille. 
 
 ## Reititys
-Koneen paikallisessa lähiverkossa käymä liikenne perustuu fyysisiin eli ns MAC-osoitteisiin (Media Access Control). Kun työasema haluaa muodostaa yhteyden palvelimenn selvitetään ensin, mitä IP-osoitetta palvelin käyttää. Yleensä tieto saadaan DNS-palvelimelta. Seuraavaksi selvitetään kuuluvatko työasema ja palvelin samaan lähiverkkoon. Se tehdään vertaamalla omaa IP-osoitetta ja maskia palvelimen IP-osoitteeseen. Jos verkko-osat molemmissa osoitteissa ovat samat, molemmat koneet kuuluvat samaan lähiverkkoon ja ne voivat keskustella suoraan keskenään.
+Koneen paikallisessa lähiverkossa käymä liikenne perustuu fyysisiin eli ns MAC-osoitteisiin (Media Access Control). Kun työasema haluaa muodostaa yhteyden palvelimenn selvitetään ensin, mitä IP-osoitetta palvelin käyttää. Yleensä tieto saadaan DNS-palvelimelta.
+
+### Reititys -koneet samassa verkossa
+Seuraavaksi selvitetään kuuluvatko työasema ja palvelin samaan lähiverkkoon. Se tehdään vertaamalla omaa IP-osoitetta ja maskia palvelimen IP-osoitteeseen. Jos verkko-osat molemmissa osoitteissa ovat samat, molemmat koneet kuuluvat samaan lähiverkkoon ja ne voivat keskustella suoraan keskenään.
 
 Esim. halutaan muodostaa yhteys palvelimeen `sql1.starasoft.intra`: 
 
@@ -44,6 +47,17 @@ Esim. halutaan muodostaa yhteys palvelimeen `sql1.starasoft.intra`:
 4. Koska koneet ovat samass verkossa pitää selvittää palvelimen MAC-osoite. Se saadaan selville **Address Resolution Protocol**:n avulla lähettämällä ns. ARP-kysely kaikille lähiverkon koneille "192.168.196.10 kerro MAC-osoitteesi". Kone jolla on tuo osoite, vastaa ja kertoo oman MAC-osoitteensa tyyliin "192.168.196.10 on A0-00-5D-36-FF-D2" 
 5. Työasema tallentaa tämän tiedon omaan ARP-välimuistiinsa (Windows-koneessa 4 min. ajaksi).
 6. Työasema lähettää viestin tähän osoitteeseen, jonka lähiverkon kytkin välittää oikeaan kaapeliin.
+
+### Reititys -koneet eri verkoissa
+Silloin kun palvelin ja työasema sijaitsevat eri verkoissa liikenne menee perille loogisten eli IP-osoitteiden perusteella. Myös MAC-osoite tarvitaan, muuta nyt selvitetään lähimmän reitittimen (Next Hop Router) MAC-osoite. Esim. halutaan lukea Iltalehden uutiset:
+1. Haetaan DNS-palvelimelta www.iltalethi.fi:n IP-osoite `13.33.243.70`
+2. Otetaan oma IP-osoite ja maski (`/24`, joista saadaan verkon osoitteeksi `192.168.253.0`
+3. Yhdistetään oma maski Iltalehden IP-osoiteeseen jolloin saadaan verkon osoitteeksi `13.33.243.0`
+4. Koska verkko-osat eivät ole samoja, liikenne pitää mennä reitittimen kautta
+5. Haetaan omist IP-asetuksista reitittimen (oletusyhdyskäytävä, default gateway) IP-osoite, joka on `192.168.253.1`
+6. Kysytään ARP-kyselyllä, mitä MAC-osoitetta reititin `192.168.253.1` käyttää.
+7. Tallenetaan vastaus ARP välimuistiin.
+8. Lähetetään viesti reitittimen MAC-osoiteeseen.
 
 ### Oktettit ja maskit
 
