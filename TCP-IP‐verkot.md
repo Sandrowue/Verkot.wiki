@@ -106,4 +106,4 @@ Pienyrityksellä ja kotikäyttäjällä on yleensä vain yksi julkinen IP-osoite
 |---|---|---|---|
 192.168.253.50:23482 | 135.181.140.230:447 | 62.183.143.129:50001 | Opettajan kone muodostaa yhteyden
 192.168.253.62:14654 | 135.181.140.230:447 | 62.183.143.129:50002 | Opiskelijan kone muodostaa yhteyden samaan palvelimeen
-192.168.253.62:14655 | 13.33.243.70:447 | 62.183.143.129:50003| Opiskelijan kone muodostaa yhteyden Iltalehten web-palvelimeen
+192.168.253.62:14655 | 13.33.243.70:447 | 62.183.143.129:50003| Opiskelijan kone muodostaa yhteyden Iltalehden web-palvelimeen
