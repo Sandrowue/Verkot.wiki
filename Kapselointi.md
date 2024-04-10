@@ -20,7 +20,7 @@ Tietokoneen ohjelmiston avulla toimivia kerroksia kutsutaan isäntäkerroksiksi 
 TCP/IP-sovelluksissa ei ole tehty selkeää jakoa sovelluksen, esitystavan ja istunnon välillä, vaan ohjelmaija saa ratkaista asiat haluamalla tavalla. Käytännössä OSI-mallin ajatukset näkyvät useimmissa käytännön ratkaisuissa.
 
 |Numero|Englanti|Suomi|Tehtävät|
-|---|---|---|---|---|
+|---|---|---|---|
 4 | Application | Sovellus | Kaikki sovellukseen liittyvät ohjelmistokompontentit
 3 | Transport | Kuljetus | Pakettien muodostus, käsittely ja kuittaukset
 2 | Internet | Internet | Verkkojen välinen tietoliikenne: reititys, priorisointi ja hallinta 
