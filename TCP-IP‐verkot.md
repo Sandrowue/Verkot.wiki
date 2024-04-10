@@ -91,3 +91,6 @@ B | 172.16-31.0.0
 C | 192.168.0 - 255.0
 
 Yksityisistä IP-osoitteista ei voi liikennöidä suoraan internettiin. Yksityinen IP-osoite on muutettaava julkiseksi IP-osoitteeksi liikenteen mahdollistamiseksi. Tämä tehdään osoitteenkääntöpalvelun avulla. Palvelusta käytetään usein lyhennettä NAT (Network Address Translation). Pienessä yrityksessä ja kotiverkoissa kyseessä on yleensä NAPT (Network Address ant Port Translation), josta käytetään myös lyhennettä PAT (Port-Address Translation)
+
+#### Socket
+TCP/IP-verkossa työasema muodostaa yhteyden palvelimeen IP-osoitten ja palvelinsovelluksen käyttämän vakioidun porttinumeron perusteella. Esim. HTTP-protokolla käyttää TCP-porttia 80, SQL Server TCP-porttia 1433 ja PostgreSQL TCP-porttia 5432.
