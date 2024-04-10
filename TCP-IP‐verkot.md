@@ -51,7 +51,7 @@ Esim. halutaan muodostaa yhteys palvelimeen `sql1.starasoft.intra`:
 ### Reititys -koneet eri verkoissa
 Silloin kun palvelin ja työasema sijaitsevat eri verkoissa liikenne menee perille loogisten eli IP-osoitteiden perusteella. Myös MAC-osoite tarvitaan, muuta nyt selvitetään lähimmän reitittimen (Next Hop Router) MAC-osoite. Esim. halutaan lukea Iltalehden uutiset:
 1. Haetaan DNS-palvelimelta www.iltalethi.fi:n IP-osoite `13.33.243.70`
-2. Otetaan oma IP-osoite ja maski (`/24`, joista saadaan verkon osoitteeksi `192.168.253.0`
+2. Otetaan oma IP-osoite ja maski `/24`, joista saadaan verkon osoitteeksi `192.168.253.0`
 3. Yhdistetään oma maski Iltalehden IP-osoiteeseen jolloin saadaan verkon osoitteeksi `13.33.243.0`
 4. Koska verkko-osat eivät ole samoja, liikenne pitää mennä reitittimen kautta
 5. Haetaan omist IP-asetuksista reitittimen (oletusyhdyskäytävä, default gateway) IP-osoite, joka on `192.168.253.1`
