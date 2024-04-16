@@ -32,3 +32,10 @@ OSI-mallin kerrokset kuitenkin löytyvät useimpien sovellusten protokollapinoja
 Kuljetuskerroksella valittavissa on kaksi eri protokollaa. **TCP** (Transmission Control Protocol) on tarkoitettu suurempien tietomäärien lähettämiseen. Siinä työasema ja palvelin suorittavat ensin ns. kättelyn (hand shaking) jossa molemmin puolin annetaan lupa datan lähettämiseen. Protokollassa on mekanismi kerrallaan lähetettävän datan maksimimäärästä sopimiseen ja datan kuittaamiseksi vastaanotetuksi. Internetissä lähetetyt datapaketit voivat tulla vastaanottajalle eri reittejä ja eri järjestyksessä kuin ne on lähetetty. Protokollaa käytetttäessä ne saadaan alkuperäiseen järjestykseen ja kadonneet paketit pyydetään lähettämään uudelleen.
 
 Kun halutaan lähettää lyhyitä viestejä, joiden perillemenoa ei tarvitse varmistaa, käytetään **UDP**-protokollaa (User Datagram Protocol). Se on ns. yhteydetön protokolla, jossa datan lähettämisestä ei sovita erikseen. Se vain lähetetään vastaanottajalle. Myöskään mitään kuittausmekanismeja tai pakettien uudelleen järjestämistä ei tehdä. DNS-palvelin on esimerkki tätä protokollaa käyttävästä sovelluksesta. Lähetetään lyhyitä kysymysiä ja saadaan lyhyitä vastauksia.
+
+# Kapselointi
+Verkkokeskeisten (Network Centric) sovellusten suunnitteluun ja ohjelmointiin liittyy olennaisesti kapselointi (encapsulation). Siinä sovelluksen datasiirtoon osallistuvat komponentit käsittelevät ainoastaan omaan toimintaansa liittyviä tietoja lukematta tai muuttamatta kaikkea siirrettävää dataa. TCP/IP-mallin mukainen kapselointi kuvataan yleensä seuraavasti:
+
+![Kapselointi drawio](https://github.com/Sandrowue/Verkot/assets/71585959/f79ca82c-5daa-4c0c-9b48-d073c8c7b397)
+
+Sovellus haluaa lähettää dataa. Kuljetuskerroksen protokolla lisää dataan omat tietovirran pilkkomiseen ja tiedon perillemenon varmistamiseen liittyvät tiedot. Verkkokerroksen protokolla lisää tarvittavat loogiset (IP) osoitteet ja muut verkkojen välisen tietoliikenteen edellyttämät tiedot. Lähiverkkoliikennettä varten verkkokortti lisää tähän tarvittavat fyysiset (MAC) osoitteet ja muut lähiverkon kannalta olennaiset tiedot.
