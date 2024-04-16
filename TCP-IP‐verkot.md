@@ -110,6 +110,18 @@ Konemäärältään pieni C-luokan verkkoja voidaan yhdistää maskia muuttamall
 Yhdistetyn verkon ensimmäinen käyttökelpoinen osoite on `192.168.0.1` ja son perinteisellä tavalla annettu reitittimen lähiverkkoliitynnän (LAN interface) osoitteeksi: Viimeinen käyttökelpoinen osoite on `192.168.1.254`. Verkon osoite on `192.168.0.0` ja broadcast-osoite `192.168.1.255`
 > :warning: Jotkon järjestelmät eivät osaa käyttää C-luokan alkuperäisiä broadcast-osoitteita. Esim. `192.168.0.255` on täysin laillinen osoite, mutta vanhoissa Windows-koneissa saa virheilmoituksen, jos koneelle antaa tämän osoitteen.
 
+192.168.0.0 -> 192.168.1.0
+192.168.2.0 -> 192.168.3.0
+192.168.4.0 -> 192.168.5.0
+192.168.6.0 -> 192.168.7.0
+
+192.168.0.0 -> 192.168.1.0 -> 192.168.2.0 -> 192.168.3.0
+192.168.4.0 -> 192.168.5.0 -> 192.168.6.0 -> 192.168.7.0
+
+192.168.0.0 -> 192.168.1.0 -> 192.168.2.0 -> 192.168.3.0 -> 192.168.4.0 -> 192.168.5.0
+
+192.168.0.0 -> 192.168.1.0 -> 192.168.2.0 -> 192.168.3.0 -> 192.168.4.0 -> 192.168.5.0 -> 192.168.6.0 -> 192.168.7.0
+
 ### Julkiset ja yksityiset osoitteet
 Julkisilla IP-osoitteilla voi käydä suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelätään loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaaan voi rekisteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet-osoitteet ilmenevät seuraavasta taulukosta:
 
