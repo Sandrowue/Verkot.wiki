@@ -103,6 +103,10 @@ Esim. pienin mahdollinen verkko sisältää kaksi konetta tai laitetta, verkon o
 
 Kuvan linkkiverkko yhsistää kodin tai pienyrityksen verkon operaattorin verkkoon. Verkon osoite on `83.124.66.4`, ensimmäisen koneen (operaattorin reitittimen liitynnän) osoite on `83.124.66.5` ja oman reitittimen WAN-liitynnän (Wide Area Network -> internet) IP-osoite `83.124.66.6`. Linkkiverkon broadcast-osoite on `83.124.66.7`. Linkkiverkon laitteiden käyttämä maski on `/30`, joka olisi desimaalimuodossa `255.255.255.252`
 
+Konemäärältään pieni C-luokan verkkoja voidaan yhdistää maskia muuttamalla suurremmiksi verkoiksi. Yhdistäminen pitää aina aloittaa ensimmäisestä verkosta, jotta se onnistuu. Kuvassa on yhdistetty C-luokan osoitesarjat `192.168.0.0` ja `192.168.1.0` toisiinsa käyttämällä 23 bitin verkkopeitettä `23`, joka olisi sesimaalimuodossa `255.255.254.0`.
+
+![Useamman_verkon_yhdistäminen drawio](https://github.com/Sandrowue/Verkot/assets/71585959/2cab27f1-5414-446a-8cf8-532c2899dd74)
+
 ### Julkiset ja yksityiset osoitteet
 Julkisilla IP-osoitteilla voi käydä suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelätään loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaaan voi rekisteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet-osoitteet ilmenevät seuraavasta taulukosta:
 
