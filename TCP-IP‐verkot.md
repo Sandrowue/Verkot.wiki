@@ -107,6 +107,8 @@ Konemäärältään pieni C-luokan verkkoja voidaan yhdistää maskia muuttamall
 
 ![Useamman_verkon_yhdistäminen drawio](https://github.com/Sandrowue/Verkot/assets/71585959/2cab27f1-5414-446a-8cf8-532c2899dd74)
 
+Yhdistetyn verkon ensimmäinen käyttökelpoinen osoite on `192.168.0.1` ja son perinteisellä tavalla annettu reitittimen lähiverkkoliitynnän (LAN interface) osoitteeksi: Viimeinen käyttökelpoinen osoite on `192.168.1.254`. Verkon osoite on `192.168.0.0` ja broadcast-osoite `192.168.1.255`
+
 ### Julkiset ja yksityiset osoitteet
 Julkisilla IP-osoitteilla voi käydä suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelätään loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaaan voi rekisteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet-osoitteet ilmenevät seuraavasta taulukosta:
 
