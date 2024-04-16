@@ -99,6 +99,9 @@ Useimmissa tapauksissa ja varsinkin yksityisiä osoitteita käyttäessä maskit 
 
 Esim. pienin mahdollinen verkko sisältää kaksi konetta tai laitetta, verkon osoitteen ja broadcast-osoitteen. Tällainen verkko muodostetaan yrityksen tai kodin reitittimen ja operaattorin reitittimen välille: 
 
+![Operaatorin_koti_tai_pienyritysverkko drawio](https://github.com/Sandrowue/Verkot/assets/71585959/b27fb55e-3036-47aa-b7e7-247285c6f8a8)
+
+
 ### Julkiset ja yksityiset osoitteet
 Julkisilla IP-osoitteilla voi käydä suoraan internet-liikenteessä. Käytettävät IP-osoitteet on ostettava ja rekisteröitävä. Koska julkisten IPv4 osoitteiden pelätään loppuvan määriteltiin IPv6-standardi, jossa osoitteen pituus on 128 bittiä ja johon sisältyy suoraan MAC-osoite. Yksityisiä IP-osoitteita puolestaan ei voi käyttää internet-liikenteessä, eikä kukaaan voi rekisteröidä niitä itselleen. Yksityiset IP-osoitteet eli ns. intranet-osoitteet ilmenevät seuraavasta taulukosta:
 
