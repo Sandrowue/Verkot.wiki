@@ -110,6 +110,8 @@ Konemäärältään pieni C-luokan verkkoja voidaan yhdistää maskia muuttamall
 Yhdistetyn verkon ensimmäinen käyttökelpoinen osoite on `192.168.0.1` ja son perinteisellä tavalla annettu reitittimen lähiverkkoliitynnän (LAN interface) osoitteeksi: Viimeinen käyttökelpoinen osoite on `192.168.1.254`. Verkon osoite on `192.168.0.0` ja broadcast-osoite `192.168.1.255`
 > :warning: Jotkon järjestelmät eivät osaa käyttää C-luokan alkuperäisiä broadcast-osoitteita. Esim. `192.168.0.255` on täysin laillinen osoite, mutta vanhoissa Windows-koneissa saa virheilmoituksen, jos koneelle antaa tämän osoitteen.
 
+Yhdistämiskelpoisten verkkojen määrittäminen pitää aina aloittaa ensimmäisestä verkosta, jotta tiedetään mitkä verkot ovat keskenään yhdistettävissä. Seuraavassa kaaviossa on C-luokan intranet-sarjojen yhdistämissuunnitelma:
+
 192.168.0.0 -> 192.168.1.0
 
 192.168.2.0 -> 192.168.3.0
