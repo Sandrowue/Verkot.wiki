@@ -43,3 +43,11 @@ Sovellus haluaa lähettää dataa. Kuljetuskerroksen protokolla lisää dataan o
 Kukin kerroksen lisäämiä tietoja kutsutaan otsakkeiksi (header). Yleisterminä puhutaan yleisesti paketeista (packet) tai käytetään lyhennettä **PDU** (Protocol Data Unit). TCP/IP-maailmassa Ethernet-verkkokortin pakettia kutsutaan kehykseksi (frame), IP-pakettia, IP-tietosähkeeksi (IP datagram). TCP-pakettia kutsutaan segmentiksi (segment) ja UDP-pakettia UDP-tietosähkeeksi(UDP datagram).
 
 Kun data tulee vastaanottatavalle laitteelle, verkkokortti lukee Ethernet-kehyksen tiedot ja poistaa siihen liittyvät otsakkett. Verkkokerroksen ohjelmisto lukee IP-otsakkeet ja poistaa ne. TCP- tai UDP-ohjelmisto lukee ja poistaa kuljetuskerroksen otsakkeet. Varsinainen sovellus käsittelee jäljelle jääneen datan.
+
+## Ethernet kehys
+
+![Ethernet-kehys drawio](https://github.com/Sandrowue/Verkot/assets/71585959/6e152f9b-abe9-4ce6-af40-ba56537e05d9)
+
+Ethernet-kehys alkaa ns. tahdistuskuviolla, jonka tarkoituksena on kertoa, että kyseessä on kokonaisen kehyksen alku, eikä esim. viallinen kehys. Siinä on vuorotelleen tietty määrä 1- ja 0-bittejä. Seuraava tieto on vastaanottavan koneen fyysinen osoite. Ethernetissä tämä MAC-osoite on 48 bittiä pitkä. 24 ensimmäistä bittiä on valmisajatunnus ja loput verkkokortin 24 bittinen sarjanumero. Esitystapana on heksadesimaalinumerot. DSAP ja SSAP ovat numerokoodeja, jotka kertovat mitä verkkokerroksen protokollaa Ethernet-kehys kuljettaa. Nykyisin se on lähes poikkeuksetta IP-protokolla. Nykyaikana DSAP ja SSAP sisältävät saman numeron.
+
+ 
